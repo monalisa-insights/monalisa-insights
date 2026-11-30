@@ -9,10 +9,10 @@
 <br/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sradhanjaliguddu&label=Profile%20Views&color=00ff9c&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Sradhanjaliguddu?label=Followers&style=flat-square&color=00ff9c" alt="GitHub Followers" />
-  <img src="https://img.shields.io/badge/Focus-Data%20Science-brightgreen?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Location-Bhubaneswar%2C%20Odisha-blue?style=flat-square" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=monalisa-insights&label=Profile%20Views&color=00ff9c&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/monalisa-insights?label=Followers&style=flat-square&color=00ff9c" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Analytics-brightgreen?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-blue?style=flat-square" alt="Location" />
 </p>
 
 
