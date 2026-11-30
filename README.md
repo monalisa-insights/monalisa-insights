@@ -104,7 +104,7 @@ const monalisa = {
   <a href="https://linkedin.com/in/monalisa-sahoo-b150052a8">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
   </a>
-  
+  &nbsp;
   <a href="mailto:monalisasahoo404@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
   </a>
@@ -128,8 +128,8 @@ const monalisa = {
   <td>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="25" alt="Python"/>
     <b> Python</b> &nbsp; • &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="25" alt="SQL"/>
-    <b> SQL</b>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="25" alt="Java"/>
+    <b> Java</b> &nbsp; • &nbsp; SQL
   </td>
 </tr>
 
@@ -137,11 +137,15 @@ const monalisa = {
 <tr>
   <td align="center">
     <img src="https://api.iconify.design/fa6-solid/database.svg?color=%2339D353" width="22" alt="" /><br/>
-    <strong>Database</strong>
+    <strong>Databases</strong>
   </td>
   <td>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="25" alt="MySQL"/>
-    <b> MySQL</b> &nbsp; • &nbsp; Relational Database Design
+    <b> MySQL</b> &nbsp; • &nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="25" alt="PostgreSQL"/>
+    <b> PostgreSQL</b> &nbsp; • &nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="25" alt="MongoDB"/>
+    <b> MongoDB</b>
   </td>
 </tr>
 
@@ -153,11 +157,13 @@ const monalisa = {
   </td>
   <td>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="25" alt="Pandas"/>
-    <b> Pandas</b> &nbsp; • &nbsp; NumPy &nbsp; • &nbsp; Data Cleaning &nbsp; • &nbsp; EDA &nbsp; • &nbsp; Data Preprocessing &nbsp; • &nbsp; Feature Engineering &nbsp; • &nbsp; Statistical Analysis
+    <b> Pandas</b> &nbsp; • &nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="25" alt="NumPy"/>
+    <b> NumPy</b> &nbsp; • &nbsp; Data Cleaning &nbsp; • &nbsp; Data Validation &nbsp; • &nbsp; Descriptive Statistics &nbsp; • &nbsp; Trend Analysis &nbsp; • &nbsp; KPI Tracking
   </td>
 </tr>
 
-<!-- VISUALIZATION -->
+<!-- DATA VISUALIZATION -->
 <tr>
   <td align="center">
     <img src="https://api.iconify.design/fa6-solid/chart-pie.svg?color=%2339D353" width="22" alt="" /><br/>
@@ -165,41 +171,35 @@ const monalisa = {
   </td>
   <td>
     <img src="https://img.icons8.com/color/48/power-bi.png" width="25" height="25" alt="Power BI"/>
-    <b> Power BI</b> &nbsp; • &nbsp; Tableau &nbsp; • &nbsp; Matplotlib &nbsp; • &nbsp; Seaborn &nbsp; • &nbsp; DAX &nbsp; • &nbsp; Power Query &nbsp; • &nbsp; Data Modeling
+    <b> Power BI</b> &nbsp; • &nbsp; Tableau &nbsp; • &nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="25" alt="Matplotlib"/>
+    Matplotlib &nbsp; • &nbsp; Seaborn &nbsp; • &nbsp; Dashboard Development &nbsp; • &nbsp; Reporting &nbsp; • &nbsp; Data Visualization
   </td>
 </tr>
 
-<!-- EXCEL -->
+<!-- EXCEL AND SPREADSHEETS -->
 <tr>
   <td align="center">
     <img src="https://api.iconify.design/fa6-solid/file-excel.svg?color=%23217346" width="22" alt="" /><br/>
-    <strong>Advanced Excel</strong>
+    <strong>Excel & Sheets</strong>
   </td>
   <td>
-    <b>VLOOKUP</b> &nbsp; • &nbsp; IF &nbsp; • &nbsp; SUMIF &nbsp; • &nbsp; Pivot Tables &nbsp; • &nbsp; Dynamic Charts
+    <b>Microsoft Excel</b> &nbsp; • &nbsp; Google Sheets &nbsp; • &nbsp; XLOOKUP &nbsp; • &nbsp; Pivot Tables &nbsp; • &nbsp; Charts &nbsp; • &nbsp; Data Cleaning
   </td>
 </tr>
 
-<!-- AI AND AUTOMATION -->
+<!-- ETL -->
 <tr>
   <td align="center">
-    <img src="https://api.iconify.design/fa6-solid/brain.svg?color=%238E75B2" width="22" alt="" /><br/>
-    <strong>AI / Automation</strong>
+    <img src="https://api.iconify.design/fa6-solid/arrows-rotate.svg?color=%2358A6FF" width="22" alt="" /><br/>
+    <strong>ETL & Version Control</strong>
   </td>
   <td>
-    Artificial Intelligence &nbsp; • &nbsp; Generative AI &nbsp; • &nbsp; Prompt Engineering &nbsp; • &nbsp; AI Tools
-  </td>
-</tr>
-
-<!-- DEVELOPMENT TOOLS -->
-<tr>
-  <td align="center">
-    <img src="https://api.iconify.design/fa6-solid/screwdriver-wrench.svg?color=%2358A6FF" width="22" alt="" /><br/>
-    <strong>Development Tools</strong>
-  </td>
-  <td>
+    Basic ETL Concepts &nbsp; • &nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="25" alt="Git"/>
+    <b> Git</b> &nbsp; • &nbsp;
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="25" alt="GitHub"/>
-    <b> GitHub</b> &nbsp; • &nbsp; Jupyter Notebook &nbsp; • &nbsp; MySQL Connector &nbsp; • &nbsp; Git &nbsp; • &nbsp; Microsoft Office &nbsp; • &nbsp; Copilot AI
+    <b> GitHub</b>
   </td>
 </tr>
 
@@ -210,7 +210,7 @@ const monalisa = {
     <strong>Soft Skills</strong>
   </td>
   <td>
-    Problem Solving &nbsp; • &nbsp; Team Collaboration &nbsp; • &nbsp; Analytical Thinking &nbsp; • &nbsp; Adaptability &nbsp; • &nbsp; Time Management
+    Problem Solving &nbsp; • &nbsp; Team Collaboration &nbsp; • &nbsp; Analytical Thinking &nbsp; • &nbsp; Communication &nbsp; • &nbsp; Adaptability
   </td>
 </tr>
 
@@ -218,67 +218,67 @@ const monalisa = {
 
 ## 💼 Professional Experience
 
-### 🤖 SAP ABAP Backend Developer - GITA Autonomous College, Bhubaneswar, Odisha
-
-- Developed and enhanced SAP backend solutions using ABAP, ABAP Objects, CDS Views, and OData services, delivered custom reports, interfaces, enhancements, and   data-migration programs with 99% data accuracy and 20% faster development delivery.
-
-- Optimized ABAP programs, SQL queries, and data-processing logic through debugging, root-cause analysis, and performance tuning; reduced execution time by 35% and recurring production defects by 25%.
-
-- Performed unit, integration, and UAT testing while providing production support for ABAP applications achieved 95% test coverage, reduced post-go-live defects by 20%, and improved issue-resolution turnaround by 30%.
-
-
-### 📊 Data Science Intern — Gwing Sft Pvt Ltd, Remote
+### 📊 Data Analyst Intern — Gwing Sft Pvt Ltd (Remote)
+📅 Aug 2026 – Nov 2026
 
 - Performed data cleaning, preprocessing, validation, and exploratory data analysis (EDA) using Python, Pandas, NumPy, Matplotlib, and Seaborn; improved dataset accuracy and analysis readiness by 30%.
+
 - Analyzed datasets to identify trends, patterns, anomalies, and actionable business insights; developed analytical workflows that reduced manual data-processing effort by 35%.
+
 - Created data visualizations and data-driven reports using Matplotlib and Seaborn to communicate KPIs and recommendations to stakeholders; improved reporting clarity and decision-making efficiency by 20%.
 
  ## 🚀 Featured Projects
 
 ### 🏡 Gurgaon Real Estate Data Analysis
-> *Oct 2026 – Present &nbsp;|&nbsp; ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/seaborn-%231A5276.svg?style=for-the-badge&logo=python&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23115A8A.svg?style=for-the-badge&logo=python&logoColor=white)*
+> ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/seaborn-%231A5276.svg?style=for-the-badge&logo=python&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23115A8A.svg?style=for-the-badge&logo=python&logoColor=white)
 
-- 🧹 Developed an end-to-end EDA workflow involving data cleaning, feature engineering, and statistical analysis.
-- 🏘️ Analyzed property prices, localities, BHK configurations, RERA status, and builder tiers to identify valuation trends.
+- 🧹 Developed an end-to-end EDA workflow for real estate data, performing data cleaning, feature engineering, and statistical analysis.
+- 🏘️ Created a new feature (Rate per Square Foot) and analyzed price, locality, BHK, RERA status, and builder tiers to uncover key property valuation drivers.
 
 ### 📊 Flipkart Sales Analysis Dashboard
-> *Sep 2026 – Oct 2026 &nbsp;|&nbsp; ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-4472C4?style=for-the-badge&logo=microsoft&logoColor=white)*
+> ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-4472C4?style=for-the-badge&logo=microsoft&logoColor=white)
 
-- 📈 Built an interactive dashboard to analyze revenue, sales volume, profit margins, customer segments, and regional KPIs.
-- ⚙️ Applied Power Query transformations and custom DAX measures for business intelligence reporting.
+- 📈 Developed an interactive Power BI dashboard to analyze revenue, sales volume, profit margins, customer segmentation, and regional KPIs.
+- ⚙️ Applied Power Query data transformations and custom DAX measures to enable dynamic reporting and product profitability analysis.
 
-### 🗄️ Customer Order Management Control System
-> *Oct 2026 – Nov 2026 &nbsp;|&nbsp; ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)*
+### 🏦 Bank Loan Credit Risk Analysis
+> ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4472C4?style=for-the-badge&logo=database&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-- 🔗 Designed normalized relational tables for Salespeople, Customers, and Orders using primary and foreign key constraints.
-- 💻 Developed Python scripts for transaction logic, incentive updates, and city-based filtering using MySQL.
+- 💳 Analyzed bank loan data using Python, SQL, Excel, and Power BI to identify high-risk borrowers and evaluate loan default patterns.
+- 📊 Developed interactive dashboards to analyze credit risk and loan portfolio performance, generating data-driven insights for risk assessment.
 
-### 💼 Employee Payroll Management System
-> *Jul 2026 – Aug 2026 &nbsp;|&nbsp; ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)*
+### 👥 HR Analytics Employee Attrition Dashboard
+> ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4472C4?style=for-the-badge&logo=database&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-- 🧮 Automated salary, allowances, tax deductions, and net pay calculations using VLOOKUP, IF, and SUMIF.
-- 📊 Used Pivot Tables and structured reporting to improve payroll analysis.
-
-## 🏆 Certifications
-
-**June 2026 – Present**  
-- **Data Science using Python - Besant Technologies**
-
-**Feb 2026 – Feb 2027**  
-- **SAP Certified Associate - Back-End Developer - ABAP Cloud**
-
-**May 2025 – Sep 2026**  
-- **Artificial Intelligence and Machine Learning - Sahnar Technologies Pvt.Ltd**
+- 👩‍💼 Developed an interactive HR Analytics and Employee Attrition Dashboard using Excel, SQL, and Power BI.
+- 📉 Analyzed employee demographics, attrition trends, job satisfaction, and workforce performance to identify turnover patterns and support data-driven HR decision-making.
 
 ## 📬 Contact
 
-For any queries, feedback, or collaboration:
-<br>
-[![Email](https://img.shields.io/badge/Email-toavilipsaswain%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:toavilipsaswain@gmail.com)<br>
-[![Phone](https://img.shields.io/badge/Phone-%2B91_7609887477-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+917609887477) <br>
-[![GitHub](https://img.shields.io/badge/GitHub-AvilipsaSwain-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toavilipsaswain-netizen) <br>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Avilipsa_Swain-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sradhanjali-pani-2a8793301) <br>
-[![Location](https://img.shields.io/badge/Location-Bhubaneswar,_Odisha,_India-FF5722?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Bhubaneswar%2C+Odisha%2C+India)
+<p align="center">
+  For any queries, feedback, or collaboration:
+  <br><br>
+
+  <a href="mailto:monalisasahoo404@gmail.com">
+    <img src="https://img.shields.io/badge/Email-MonalisaSahoo404%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+  <a href="tel:+918260695104">
+    <img src="https://img.shields.io/badge/Phone-%2B91_8260695104-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/>
+  </a>
+
+  <a href="https://github.com/monalisa-insights">
+    <img src="https://img.shields.io/badge/GitHub-monalisa--insights-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+
+  <a href="https://linkedin.com/in/monalisa-sahoo-b150052a8">
+    <img src="https://img.shields.io/badge/LinkedIn-Monalisa_Sahoo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="https://www.google.com/maps/search/?api=1&query=Bengaluru%2C+Karnataka%2C+India">
+    <img src="https://img.shields.io/badge/Location-Bengaluru%2C_India-FF5722?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  </a>
+</p>
 
 ## 💡 Data Insight of the Day
 
