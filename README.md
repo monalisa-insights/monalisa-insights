@@ -83,25 +83,8 @@ const monalisa = {
     "Power BI Dashboards",
     "Data Visualization"
   ],
-  askMeAbout: [
-    "Python",
-    "SQL",
-    "Excel",
-    "Power BI",
-    "Tableau",
-    "Pandas",
-    "NumPy",
-    "EDA",
-    "Data Cleaning",
-    "Data Visualization"
-  ],
-  softSkills: [
-    "Problem Solving",
-    "Team Collaboration",
-    "Analytical Thinking",
-    "Communication",
-    "Adaptability"
-  ],
+  askMeAbout: [ "Python", "SQL", "Excel", "Power BI", "Tableau", "Pandas", "NumPy", "EDA", "Data Cleaning", "Data Visualization"],
+  softSkills: [ "Problem Solving", "Team Collaboration", "Analytical Thinking", "Communication", "Adaptability"],
   funFact: "I love exploring datasets, finding hidden patterns, and turning numbers into meaningful stories that support better decisions."
 };
 ```
