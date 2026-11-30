@@ -104,7 +104,7 @@ const monalisa = {
   <a href="https://linkedin.com/in/monalisa-sahoo-b150052a8">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
   </a>
-  &nbsp;
+  
   <a href="mailto:monalisasahoo404@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
   </a>
