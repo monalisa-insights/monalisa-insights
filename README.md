@@ -22,17 +22,18 @@
 ## 👨‍🎓 About Me
 ### 📊 Data Analytics Candidate
 
+```diff
 + ██████╗  █████╗ ████████╗ █████╗     █████╗ ███╗   ██╗ █████╗ ██╗  ██╗████████╗██╗ ██████╗███████╗
 + ██╔══██╗██╔══██╗╚══██╔══╝██╔══██╗   ██╔══██╗████╗  ██║██╔══██╗██║  ██║╚══██╔══╝██║██╔════╝██╔════╝
 + ██║  ██║███████║   ██║   ███████║   ███████║██╔██╗ ██║███████║███████║   ██║   ██║██║     █████╗
 + ██║  ██║██╔══██║   ██║   ██╔══██║   ██╔══██║██║╚██╗██║██╔══██║██╔══██║   ██║   ██║██║     ██╔══╝
 + ██████╔╝██║  ██║   ██║   ██║  ██║   ██║  ██║██║ ╚████║██║  ██║██║  ██║   ██║   ██║╚██████╗███████╗
 + ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝ ╚═════╝╚══════╝
-
-
+```
 
 ### 💻 Data Analytics Candidate
 
+```javascript
 const monalisa = {
   name: "Monalisa Sahoo",
   role: "Entry-Level Data Analyst | Data Analytics",
@@ -103,7 +104,7 @@ const monalisa = {
   ],
   funFact: "I love exploring datasets, finding hidden patterns, and turning numbers into meaningful stories that support better decisions."
 };
-
+```
 
 
 ## 🎓 Education
