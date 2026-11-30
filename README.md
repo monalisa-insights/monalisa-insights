@@ -92,20 +92,17 @@ const monalisa = {
 
 ## 🎓 Education
 
-🏫 GITA Autonomous College, Bhubaneswar, Odisha <br>
-🎓 B.Tech — Computer Science & Engineering (IoT) <br>
-📅 2022 – 2026 <br>
-📊 CGPA: 7.68 / 10.0 <br>
-
-🏫 Nimapada Autonomous College, Puri, Odisha <br>
-🎓 Higher Secondary School — Science (PCMB) <br>
-📅 2020 – 2022 <br>
-📊 Percentage: 69 <br>
+🏫 Sri Sri Jagannath Degree Vidyalaya, Kendrapada, Odisha <br>
+🎓 Bachelor of Science <br>
+📅 2020 – 2023 <br>
+📊 Percentage: 78%
 
 
 ## 🌐 Connect With Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sradhanjali-pani-2a8793301) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:toavilipsaswain@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]((https://linkedin.com/in/monalisa-sahoo-b150052a8))
+
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:monalisasahoo404@gmail.com)
 
 
 
