@@ -20,44 +20,89 @@
 ---
 
 ## 👨‍🎓 About Me
-### 📊 Data Science Candidate
+### 📊 Data Analytics Candidate
 
-```diff
-+ ██████╗  █████╗ ████████╗ █████╗     ███████╗ ██████╗██╗███████╗███╗   ██╗ ██████╗███████╗
-+ ██╔══██╗██╔══██╗╚══██╔══╝██╔══██╗    ██╔════╝██╔════╝██║██╔════╝████╗  ██║██╔════╝██╔════╝
-+ ██║  ██║███████║   ██║   ███████║    ███████╗██║     ██║█████╗  ██╔██╗ ██║██║     █████╗
-+ ██║  ██║██╔══██║   ██║   ██╔══██║    ╚════██║██║     ██║██╔══╝  ██║╚██╗██║██║     ██╔══╝
-+ ██████╔╝██║  ██║   ██║   ██║  ██║    ███████║╚██████╗██║███████╗██║ ╚████║╚██████╗███████╗
-+ ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝    ╚══════╝ ╚═════╝╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝╚══════╝
-```
++ ██████╗  █████╗ ████████╗ █████╗     █████╗ ███╗   ██╗ █████╗ ██╗  ██╗████████╗██╗ ██████╗███████╗
++ ██╔══██╗██╔══██╗╚══██╔══╝██╔══██╗   ██╔══██╗████╗  ██║██╔══██╗██║  ██║╚══██╔══╝██║██╔════╝██╔════╝
++ ██║  ██║███████║   ██║   ███████║   ███████║██╔██╗ ██║███████║███████║   ██║   ██║██║     █████╗
++ ██║  ██║██╔══██║   ██║   ██╔══██║   ██╔══██║██║╚██╗██║██╔══██║██╔══██║   ██║   ██║██║     ██╔══╝
++ ██████╔╝██║  ██║   ██║   ██║  ██║   ██║  ██║██║ ╚████║██║  ██║██║  ██║   ██║   ██║╚██████╗███████╗
++ ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝ ╚═════╝╚══════╝
 
 
 
-### 💻 Data Science Candidate
+### 💻 Data Analytics Candidate
 
-```javascript
-const avilipsa = {
-  name: "Avilipsa Swain",
-  role: "Aspiring Data Analyst | Data Science Candidate",
-  location: "Bhubaneswar, Odisha 🇮🇳",
-  focus: "Transforming raw data into meaningful insights through data analysis, visualization, and intelligent solutions",
+const monalisa = {
+  name: "Monalisa Sahoo",
+  role: "Entry-Level Data Analyst | Data Analytics",
+  location: "Bengaluru, Karnataka, India 🇮🇳",
+  focus: "Turning raw data into meaningful insights through data cleaning, exploratory analysis, visualization, and data-driven decision-making",
 
-  programming: ["Python", "SQL"],
-  database: ["MySQL", "Relational Database Design"],
-  dataAnalysis: ["Pandas", "NumPy", "Data Cleaning", "EDA", "Data Preprocessing", "Feature Engineering", "Statistical Analysis"],
-  visualizationAndBI: ["Power BI", "Tableau", "Matplotlib", "Seaborn", "DAX", "Power Query", "Data Modeling"],
-  advancedExcel: ["VLOOKUP", "IF", "SUMIF", "Pivot Tables", "Dynamic Charts"],
-  aiAndAutomation: ["Artificial Intelligence", "Generative AI", "Prompt Engineering", "AI Tools"],
-  developmentTools: ["GitHub", "Jupyter Notebook", "MySQL Connector", "Git", "Microsoft Office", "Copilot AI"],
-  softSkills: ["Problem Solving", "Team Collaboration", "Analytical Thinking", "Adaptability", "Time Management"],
-
-  currentlyLearning: ["Advanced Data Analytics", "Machine Learning", "Data Science"],
-  collaborateOn: ["Data Analytics Projects", "Data Visualization", "Python Projects", "SQL Projects"],
-  askMeAbout: ["Python", "SQL", "Power BI", "Tableau", "Excel", "Data Analysis", "Data Visualization"],
-  funFact: "I enjoy exploring data, discovering hidden patterns, and transforming complex information into actionable insights."
+  programmingLanguages: ["Python", "Java"],
+  queryLanguages: ["SQL"],
+  pythonLibraries: ["Pandas", "NumPy", "Matplotlib", "Seaborn"],
+  dataAnalysis: ["Data Cleaning", "Data Preprocessing", "Data Validation", "Exploratory Data Analysis (EDA)", "Descriptive Statistics", "Trend Analysis",
+                 "Feature Engineering", "KPI Tracking"],
+  visualizationAndBI: ["Power BI", "Tableau", "Dashboard Development", "Data Visualization", "Reporting"],
+  excelAndSpreadsheets: [ "Microsoft Excel", "Pivot Tables", "XLOOKUP", "Charts", "Data Cleaning", "Google Sheets"],
+  databases: ["MySQL", "PostgreSQL", "MongoDB"],
+  dataEngineeringBasics: ["Basic ETL Concepts", "Data Transformation"],
+  toolsAndVersionControl: ["Git","GitHub","Power Query"],
+  experience: {
+    role: "Data Analyst Intern",
+    company: "Gwing Sft Pvt Ltd",
+    duration: "Aug 2026 – Nov 2026",
+    responsibilities: [
+      "Data Cleaning and Preprocessing",
+      "Exploratory Data Analysis",
+      "Data Validation",
+      "Trend and Pattern Identification",
+      "Data Visualization",
+      "KPI Reporting",
+      "Actionable Business Insights"
+    ]
+  },
+  projects: [
+    "Gurgaon Real Estate Data Analysis",
+    "Flipkart Sales Analysis Dashboard",
+    "Bank Loan Credit Risk Analysis",
+    "HR Analytics Employee Attrition Dashboard"
+  ],
+  currentlyLearning: [
+    "Advanced Data Analytics",
+    "SQL",
+    "Python for Data Analysis",
+    "Business Intelligence"
+  ],
+  collaborateOn: [
+    "Data Analytics Projects",
+    "Python Data Analysis",
+    "SQL Projects",
+    "Power BI Dashboards",
+    "Data Visualization"
+  ],
+  askMeAbout: [
+    "Python",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Tableau",
+    "Pandas",
+    "NumPy",
+    "EDA",
+    "Data Cleaning",
+    "Data Visualization"
+  ],
+  softSkills: [
+    "Problem Solving",
+    "Team Collaboration",
+    "Analytical Thinking",
+    "Communication",
+    "Adaptability"
+  ],
+  funFact: "I love exploring datasets, finding hidden patterns, and turning numbers into meaningful stories that support better decisions."
 };
-```
-
 
 
 
